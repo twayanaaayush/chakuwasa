@@ -1,6 +1,6 @@
-# Chaku Wasa: — Landing Page
+# Chaku Wasa: Landing Page
 
-React + Vite + Tailwind implementation of the Chaku Wasa: brand landing page, ported from the design handoff in `design_handoff_chaku_wasa_rebrand/`.
+React + Vite + Tailwind implementation of the Chaku Wasa: brand landing page
 
 ## Stack
 
